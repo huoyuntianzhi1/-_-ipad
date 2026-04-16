@@ -1,0 +1,5 @@
+{
+  "name": "时光日记",
+  "description": "A diary system that generates cartoon-style infographics based on daily entries.",
+  "requestFramePermissions": []
+}

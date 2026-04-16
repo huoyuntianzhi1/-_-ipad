@@ -1,0 +1,51 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cover" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8e1a7"/>
+      <stop offset="100%" style="stop-color:#e8c96a"/>
+    </linearGradient>
+    <linearGradient id="spine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#c49a4c"/>
+      <stop offset="50%" style="stop-color:#dbb55e"/>
+      <stop offset="100%" style="stop-color:#c49a4c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" fill="#f5f5f7"/>
+
+  <!-- Book shadow -->
+  <rect x="106" y="96" width="340" height="340" rx="12" fill="#000" opacity="0.15"/>
+
+  <!-- Book cover spine -->
+  <rect x="96" y="86" width="40" height="340" rx="8" fill="url(#spine)"/>
+
+  <!-- Book cover front -->
+  <rect x="116" y="86" width="300" height="340" rx="12" fill="url(#cover)"/>
+
+  <!-- Cover border -->
+  <rect x="126" y="96" width="280" height="320" rx="8" fill="none" stroke="#c49a4c" stroke-width="3"/>
+
+  <!-- Title text area -->
+  <rect x="156" y="140" width="220" height="50" rx="4" fill="#fff" opacity="0.9"/>
+
+  <!-- Japanese character 日 -->
+  <text x="200" y="180" font-family="Hiragino Mincho ProN, serif" font-size="48" fill="#c49a4c" font-weight="bold">日</text>
+
+  <!-- Decorative line -->
+  <rect x="176" y="210" width="180" height="3" rx="1.5" fill="#c49a4c" opacity="0.6"/>
+
+  <!-- Diary lines preview -->
+  <g opacity="0.4">
+    <rect x="146" y="250" width="240" height="2" rx="1" fill="#888"/>
+    <rect x="146" y="275" width="240" height="2" rx="1" fill="#888"/>
+    <rect x="146" y="300" width="240" height="2" rx="1" fill="#888"/>
+    <rect x="146" y="325" width="180" height="2" rx="1" fill="#888"/>
+  </g>
+
+  <!-- Bookmark ribbon -->
+  <path d="M396 96 L396 200 L380 185 L364 200 L364 96 Z" fill="#e85d75"/>
+
+  <!-- Book pages effect on right -->
+  <rect x="406" y="86" width="10" height="340" fill="#fff" opacity="0.3"/>
+</svg>

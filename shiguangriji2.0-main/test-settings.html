@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings 组件测试</title>
+</head>
+<body>
+  <div id="root"></div>
+  <div id="test-result" style="padding: 20px; font-family: monospace;"></div>
+
+  <script type="module">
+    import { SettingsTrigger } from '/src/components/Settings.tsx';
+
+    const testDiv = document.getElementById('test-result');
+    try {
+      testDiv.innerHTML = `
+        <h2>✅ SettingsTrigger 组件导入成功！</h2>
+        <p>组件类型: ${typeof SettingsTrigger}</p>
+        <p>组件名称: ${SettingsTrigger.name || '匿名组件'}</p>
+        <hr>
+        <p>如果主页面没有显示齿轮图标，可能是：</p>
+        <ol>
+          <li>浏览器缓存问题 - 请按 Cmd+Shift+R 强制刷新</li>
+          <li>组件渲染错误 - 请检查浏览器控制台</li>
+          <li>样式问题 - 齿轮图标可能与其他元素重叠</li>
+        </ol>
+      `;
+    } catch (error) {
+      testDiv.innerHTML = `
+        <h2>❌ 组件导入失败</h2>
+        <p>错误: ${error.message}</p>
+      `;
+    }
+  </script>
+</body>
+</html>

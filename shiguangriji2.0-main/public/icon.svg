@@ -1,0 +1,76 @@
+<svg width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 可爱粉色渐变 -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fce7f3"/>
+      <stop offset="100%" style="stop-color:#fbcfe8"/>
+    </linearGradient>
+
+    <!-- 书本封面渐变 -->
+    <linearGradient id="coverGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f9a8d4"/>
+      <stop offset="100%" style="stop-color:#f472b6"/>
+    </linearGradient>
+
+    <!-- 阴影滤镜 -->
+    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dx="0" dy="4" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="512" height="512" rx="115" fill="url(#bgGradient)"/>
+
+  <!-- 装饰星星 -->
+  <g fill="#f9a8d4" opacity="0.4">
+    <circle cx="80" cy="100" r="12"/>
+    <circle cx="440" cy="80" r="8"/>
+    <circle cx="450" cy="400" r="10"/>
+    <circle cx="60" cy="420" r="6"/>
+  </g>
+
+  <!-- 书本主体 -->
+  <g filter="url(#softShadow)">
+    <!-- 书本阴影 -->
+    <rect x="116" y="106" width="300" height="340" rx="16" fill="#000" opacity="0.1"/>
+
+    <!-- 书本封面 -->
+    <rect x="106" y="96" width="300" height="340" rx="20" fill="url(#coverGradient)"/>
+
+    <!-- 可爱内框 -->
+    <rect x="126" y="116" width="260" height="300" rx="16" fill="#fff" opacity="0.95"/>
+
+    <!-- 日字 -->
+    <text x="256" y="240" font-family="Hiragino Sans, -apple-system, sans-serif" font-size="120" fill="#f472b6" font-weight="bold" text-anchor="middle">日</text>
+
+    <!-- 可爱装饰线 -->
+    <g opacity="0.3">
+      <rect x="166" y="280" width="180" height="3" rx="1.5" fill="#f472b6"/>
+      <rect x="166" y="300" width="180" height="3" rx="1.5" fill="#f472b6"/>
+      <rect x="166" y="320" width="140" height="3" rx="1.5" fill="#f472b6"/>
+    </g>
+
+    <!-- 可爱书签 -->
+    <path d="M386 116 L386 220 L370 205 L354 220 L354 116 Z" fill="#fb7185" rx="8"/>
+  </g>
+
+  <!-- 装饰爱心 -->
+  <g fill="#fb7185" opacity="0.5">
+    <path d="M120 160 C120 150 130 140 140 140 C150 140 155 150 155 155 C155 150 160 140 170 140 C180 140 190 150 190 160 C190 180 155 200 155 200 C155 200 120 180 120 160" transform="scale(0.8) translate(30, 30)"/>
+  </g>
+
+  <!-- 闪光效果 -->
+  <g fill="#fff" opacity="0.6">
+    <circle cx="140" cy="380" r="3"/>
+    <circle cx="380" cy="140" r="4"/>
+    <circle cx="400" cy="360" r="2"/>
+  </g>
+</svg>
